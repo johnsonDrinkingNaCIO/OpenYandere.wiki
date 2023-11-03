@@ -1,6 +1,6 @@
 # GamePlay
 
-* Managers
+* [Managers](https://github.com/johnsonDrinkingNaCIO/OpenYandere/wiki/Title-2#managers)
 * Characters
 
 # Managers
