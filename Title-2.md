@@ -18,7 +18,8 @@ Character class is the base class of all Characters(etc:students or senpai)
 they consist important data 
 
 # how interictal work
-1.each npc has a gameobject that contains a prompt script(that is inherhit from a monoscript,called the interactables)1. 1. 
+1. 
+1. each npc has a gameobject that contains a prompt script(that is inherhit from a monoscript,called the interactables)1. 1. 
 2. it checks if player is in range and calls the  Ui manager via the getRadialpromt
 3. UI manager gives one copy of the radicalpromt Gameobject and activates it
 4. the radicalpromt gameobject checks if the player held the key and invokes its on prompt trigger event
